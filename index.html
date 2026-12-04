@@ -1,0 +1,153 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="google-site-verification" content="QEeI4y4RpQt3ZBHgNHdQQVcbSNAbejGnjoKk3--ckPA" />
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lost, Delayed or Damaged Luggage Claim Tool – PIR checklist, deadline clock, claim letter (free)</title>
+<meta name="description" content="Free tool for a delayed, damaged or lost checked bag: airline baggage report (PIR) checklist, Montreal Convention 7-day and 21-day windows, the 1,519 SDR limit explained as a cap on proven loss, receipt checklist and a claim letter. Runs in your browser. Not flight-delay compensation.">
+<link rel="canonical" href="https://bishoppjay-del.github.io/baggage-claim-defence/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Baggage Claim Defence">
+<meta property="og:title" content="Lost, Delayed or Damaged Luggage Claim Tool – free checklist, deadlines and letter">
+<meta property="og:description" content="Bag delayed, damaged or lost? File the airline report, track the deadline, list your receipts and build a claim letter. Free, runs in your browser.">
+<meta property="og:url" content="https://bishoppjay-del.github.io/baggage-claim-defence/">
+<meta property="og:image" content="https://bishoppjay-del.github.io/baggage-claim-defence/img/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lost, Delayed or Damaged Luggage Claim Tool – free checklist, deadlines and letter">
+<meta name="twitter:description" content="Bag delayed, damaged or lost? File the airline report, track the deadline, list your receipts and build a claim letter. Free, runs in your browser.">
+<meta name="twitter:image" content="https://bishoppjay-del.github.io/baggage-claim-defence/img/og-image.png">
+<link rel="stylesheet" href="css/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Baggage Claim Defence","url":"https://bishoppjay-del.github.io/baggage-claim-defence/","description":"Free checklist, deadline clock and letter builder for delayed, damaged or lost checked baggage.","inLanguage":"en","publisher":{"@type":"Organization","name":"Andwat Co","url":"https://tradieguides.com.au/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long do I have to complain about damaged or delayed luggage on an international flight?","acceptedAnswer":{"@type":"Answer","text":"Article 31 of the Montreal Convention requires a written complaint. For damage, complain forthwith after discovering it and at the latest within 7 days of receiving the checked bag. For delay, complain within 21 days of the bag being placed at your disposal. Your airline's own rules may be shorter or longer for other trips, so report at the airport and write to the airline as soon as you can."}},{"@type":"Question","name":"What is the Montreal Convention baggage limit?","acceptedAnswer":{"@type":"Answer","text":"From 28 December 2024 the limit for destruction, loss, damage or delay of baggage under Article 22(2) is 1,519 Special Drawing Rights per passenger, according to ICAO's 2024 revision and the Canadian Transportation Agency. It is a ceiling on the airline's liability for proven loss, not an amount you are paid automatically."}},{"@type":"Question","name":"What is the limit for lost luggage on a US domestic flight?","acceptedAnswer":{"@type":"Answer","text":"Under 14 CFR 254.4 a US carrier may not limit its liability for provable damages from disappearance of, damage to or delay in delivery of baggage to less than US$4,700 per passenger on covered flights. It is a limit on proven loss, not a payout, and it is a different rule from the Montreal Convention limit."}},{"@type":"Question","name":"Is this the same as flight delay compensation?","acceptedAnswer":{"@type":"Answer","text":"No. Flight delay compensation (for example EU261 or UK261) is about a late or cancelled flight. This tool is about your checked bag. If your flight was also delayed, use the separate flight delay calculator."}}]}]}</script>
+</head><body>
+<header><div class="wrap"><h1>Bag delayed, damaged or lost?</h1><p>Airline report checklist · deadline clock · receipt list · claim letter · free · nothing uploaded</p></div></header>
+<main class="wrap">
+
+<div class="notice"><strong>This is about your bag. It is not flight-delay compensation.</strong> Cash for a late or cancelled flight (EU261, UK261) is a different claim. If your flight was also late, use the <a href="https://bishoppjay-del.github.io/flight-delay-claim/?utm_source=baggage-claim-defence">flight delay compensation calculator</a> for that. For a missing or damaged bag, stay here.</div>
+
+<section id="step1" class="card">
+<h2>1. What happened to your checked bag?</h2>
+<label class="chk"><input type="radio" name="problem" value="delayed" checked> <span><strong>Delayed.</strong> It arrived late, or it has not arrived yet.</span></label>
+<label class="chk"><input type="radio" name="problem" value="damaged"> <span><strong>Damaged.</strong> The bag or something inside it was damaged.</span></label>
+<label class="chk"><input type="radio" name="problem" value="lost"> <span><strong>Lost.</strong> The airline cannot find it, or it is days overdue.</span></label>
+<label class="chk"><input type="radio" name="problem" value="unsure"> <span><strong>Not sure.</strong> It is not on the belt yet.</span></label>
+<p class="small" id="probHint"></p>
+<h3>Which rules apply to your trip?</h3>
+<label class="chk"><input type="radio" name="regime" value="intl" checked> <span><strong>International flight</strong> (the Montreal Convention applies to most international trips, including EU airlines on flights within the EU).</span></label>
+<label class="chk"><input type="radio" name="regime" value="us"> <span><strong>US domestic flight</strong> (inside the United States, US rules 14 CFR Part 254).</span></label>
+<label class="chk"><input type="radio" name="regime" value="other"> <span><strong>Other domestic flight</strong> (for example inside Australia or Canada).</span></label>
+<p class="small">Pick one path. The deadlines and limits below belong to that path only and are never mixed. Not sure? Your ticket's conditions of carriage say which rules apply.</p>
+<p class="small" id="regimeHint"></p>
+</section>
+
+<section id="step2" class="card">
+<h2>2. At the airport: file the airline's baggage report (PIR)</h2>
+<p class="small">Do this before you leave the baggage hall. Official Australian guidance says to report a missing or damaged bag at the airport before leaving the baggage hall, to your airline (not the airport), and that strict time limits often apply. Ticks are saved on this device only.</p>
+<ul class="list" id="pirList"></ul>
+<p class="small">Source: Australian Government, Air Passenger Travel Guide, Section 6 (see sources below).</p>
+</section>
+
+<section id="step3" class="card">
+<h2>3. Deadline clock</h2>
+<div class="row">
+<div><label for="f_receivedDate" id="lbl_received">Date the bag was delivered or made available to you</label><input type="date" id="f_receivedDate"></div>
+<div id="expWrap" style="display:none"><label for="f_expectedDate">Date the bag should have arrived</label><input type="date" id="f_expectedDate"></div>
+</div>
+<div id="clock" class="notice"></div>
+<p class="small">Montreal Convention windows (Article 31, written complaint required): <strong>7 days</strong> from receipt for damage, <strong>21 days</strong> from the bag being placed at your disposal for delay. Where the claim goes to court, Article 35 gives two years from arrival or the date the aircraft ought to have arrived. This clock only counts days from the dates you enter. It does not know your airline's own rules. Complain as early as you can.</p>
+</section>
+
+<section id="step4" class="card">
+<h2>4. The liability limit (a cap on proven loss, not a payout)</h2>
+<div id="capBox"></div>
+<label for="f_sdrRate" id="lbl_sdr">Optional: SDR rate you looked up yourself (1 SDR = how many units of your currency?)</label>
+<div class="row"><div><input type="number" step="0.00001" min="0" id="f_sdrRate" placeholder="e.g. rate from the IMF page"></div><div><input type="text" id="f_sdrRateDate" placeholder="date you read it"></div></div>
+<p class="small" id="capOwn"></p>
+<p class="small">No live exchange rate is used on this page. Official dated illustrations of 1,519 SDR: about CAD 2,780 (Canadian Transportation Agency, at 1 SDR = CAD 1.83 on 4 December 2024); about US$2,028 (1,519 x the IMF's published US$1.33509 per SDR for 4 December 2026). Rates move daily: <a href="https://www.imf.org/external/np/fin/data/rms_sdrv.aspx">IMF SDR valuation</a>.</p>
+</section>
+
+<section id="step5" class="card">
+<h2>5. Receipts and items</h2>
+<p class="small"><strong>Delayed:</strong> keep itemised receipts for essentials you had to buy while the bag was missing, and ask the airline in writing what it will cover. <strong>Damaged or lost:</strong> list what was damaged or in the bag, with the approximate age and any proof you have (receipts, photos, bank statements). Airlines may deduct for age and wear. List only what is true. Do not add items you did not own or buy.</p>
+<div id="lines"></div>
+<button type="button" class="sec" id="addLine">+ Add a line</button>
+<div id="totals" class="small"></div>
+<label for="f_currency">Currency of the amounts</label><input type="text" id="f_currency" placeholder="e.g. AUD" style="max-width:160px">
+<p class="small">Official Australian guidance notes airlines are not usually liable for normal wear and tear, minor scratches, inherent defects, or damage from overpacking or unsuitable packing.</p>
+</section>
+
+<section id="step6" class="card">
+<h2>6. Build your claim letter</h2>
+<div class="row">
+<div><label for="f_name">Your name</label><input type="text" id="f_name"></div>
+<div><label for="f_contact">Your email, phone and postal address</label><input type="text" id="f_contact"></div>
+<div><label for="f_airline">Airline that operated the flight</label><input type="text" id="f_airline"></div>
+<div><label for="f_booking">Booking reference</label><input type="text" id="f_booking"></div>
+<div><label for="f_flights">Flight number(s)</label><input type="text" id="f_flights" placeholder="e.g. XX123 then YY456"></div>
+<div><label for="f_flightDate">Flight date</label><input type="date" id="f_flightDate"></div>
+<div><label for="f_tag">Bag tag number (if you have it)</label><input type="text" id="f_tag"></div>
+<div><label for="f_pir">Airline baggage report (PIR) reference (leave blank if you do not have one)</label><input type="text" id="f_pir"></div>
+<div><label for="f_reportDate">Date you first reported it to the airline</label><input type="date" id="f_reportDate"></div>
+<div><label for="f_replyDays">Ask for a reply within (days)</label><input type="number" min="1" id="f_replyDays" value="14"></div>
+</div>
+<div id="descWrap" style="display:none"><label for="f_desc">Describe the damage (what the bag looks like now)</label><input type="text" id="f_desc" placeholder="e.g. cracked shell, broken wheel"></div>
+<h3>What you will enclose (tick only what you really have)</h3>
+<label class="chk"><input type="checkbox" id="a_att_pir"> <span>Copy of the airline's baggage report (PIR)</span></label>
+<label class="chk"><input type="checkbox" id="a_att_tag"> <span>Photo or copy of the baggage tag</span></label>
+<label class="chk"><input type="checkbox" id="a_att_boarding"> <span>Boarding pass and booking confirmation</span></label>
+<label class="chk"><input type="checkbox" id="a_att_photos"> <span>Photos of the bag and any damage</span></label>
+<label class="chk"><input type="checkbox" id="a_att_receipts"> <span>Receipts for the amounts claimed</span></label>
+<h3>Check before you send</h3>
+<ul class="list checks" id="checks"></ul>
+<label for="letter">Your letter (edit it, then copy)</label>
+<textarea id="letter" spellcheck="true"></textarea>
+<button type="button" id="copyLetter">Copy letter</button><button type="button" class="sec" id="dlLetter">Download .txt</button><button type="button" class="sec" id="printLetter">Print letter</button><button type="button" class="sec" id="resetAll">Clear saved data</button>
+<span class="small" id="copyMsg"></span>
+<div id="printCopy"></div>
+<p class="small">The letter only contains what you entered. It never makes up a PIR number, a receipt or a date. Everything stays in your browser.</p>
+</section>
+
+<section id="links" class="card">
+<h2>7. Official links</h2>
+<div class="region"><h3>International (Montreal Convention)</h3><ul>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22001A0718(01)">Montreal Convention text (EU Official Journal)</a> – Articles 17, 19, 22, 31, 35</li>
+<li><a href="https://otc-cta.gc.ca/eng/content/notification-air-carriers-upward-revision-limits-liability-governed-montreal-convention">Canadian Transportation Agency: revised limits from 28 December 2024</a></li>
+<li><a href="https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf">ICAO: 2024 revised limits of liability</a></li></ul></div>
+<div class="region"><h3>United States</h3><ul>
+<li><a href="https://www.transportation.gov/lost-delayed-or-damaged-baggage">US DOT: lost, delayed or damaged baggage</a></li>
+<li><a href="https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-254">14 CFR Part 254, Domestic Baggage Liability (eCFR)</a></li>
+<li><a href="https://www.transportation.gov/airconsumer/file-consumer-complaint">US DOT: file an air travel complaint</a> (give the airline the chance to resolve it first)</li></ul></div>
+<div class="region"><h3>Canada</h3><ul>
+<li><a href="https://otc-cta.gc.ca/eng/limits-liability-passengers-and-goods">Canadian Transportation Agency: limits of liability for passengers and goods</a> (the CTA says the Air Passenger Protection Regulations apply the Montreal rules and limits to baggage on domestic services; check the CTA pages and your airline's tariff, especially for delayed baggage)</li></ul></div>
+<div class="region"><h3>Australia</h3><ul>
+<li><a href="https://www.infrastructure.gov.au/infrastructure-transport-vehicles/aviation/aviation-consumer-ombuds-scheme/australian-air-passenger-travel-guide/section-6-delayed-lost-or-damaged-baggage">Australian Air Passenger Travel Guide, Section 6: delayed, lost or damaged baggage</a></li></ul></div>
+<div class="region"><h3>European Union</h3><ul>
+<li><a href="https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm">Your Europe: air passenger rights (lost, damaged or delayed luggage)</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32002R0889">Regulation (EC) 889/2002</a>: an EU air carrier's liability for passengers and their baggage is governed by the Montreal Convention provisions</li></ul></div>
+</section>
+
+<section id="facts" class="card">
+<h2>What the official sources say (read 5 December 2026)</h2>
+<ul>
+<li><strong>Complaint windows, international:</strong> Montreal Convention Art. 31(2): damage, forthwith after discovery and at the latest within 7 days of receipt of checked baggage; delay, within 21 days from the date the baggage was placed at your disposal. Art. 31(3): the complaint must be in writing. Art. 31(4): if no complaint is made in time, no action lies against the carrier, save in the case of fraud on its part. Source: <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:22001A0718(01)">EU Official Journal L 194, 18 July 2001</a>.</li>
+<li><strong>Lost bag:</strong> Art. 17(3): if the carrier admits the loss, or the bag has not arrived 21 days after it ought to have arrived, the passenger can enforce the rights under the contract of carriage. Art. 17(2): the carrier is not liable to the extent damage resulted from the inherent defect, quality or vice of the baggage.</li>
+<li><strong>Limit, international:</strong> Art. 22(2) as revised: 1,519 SDR per passenger for destruction, loss, damage or delay of baggage, effective 28 December 2024. Sources: <a href="https://www.icao.int/sites/default/files/secretariat/legal/LEB%20Treaty%20Collection%20Documents/2024_Revised_Limits_of_Liability_Under_the_Montreal_Convention_of_1999_en.pdf">ICAO</a>; <a href="https://otc-cta.gc.ca/eng/content/notification-air-carriers-upward-revision-limits-liability-governed-montreal-convention">Canadian Transportation Agency</a>. Art. 22(2) also lets a passenger make a special declaration of interest in delivery at check-in, with a supplementary sum, for a higher limit.</li>
+<li><strong>Limit, US domestic:</strong> 14 CFR 254.4 (eCFR, current as read): on covered flights an airline "shall not limit its liability for provable direct or consequential damages resulting from the disappearance of, damage to, or delay in delivery of a passenger's personal property, including baggage, in its custody to an amount less than $4,700 for each passenger." US DOT's consumer page presents $4,700 as the domestic limit and says airlines may pay more. This is not the Montreal figure and is not applied to international trips.</li>
+<li><strong>US bag-fee refund:</strong> US DOT says a passenger is entitled to a refund of the baggage fee if the bag is declared lost or significantly delayed (domestic: not delivered within 12 hours of arrival; international: 15 hours for flights of 12 hours or less, 30 hours for longer flights).</li>
+<li><strong>Lost-bag timing, US:</strong> US DOT says most airlines declare a bag lost between five and fourteen days after the flight, but it varies by airline.</li>
+<li><strong>Australia:</strong> report before leaving the baggage hall, to the airline; strict time limits often apply; passenger protections come from the Montreal Convention and the Civil Aviation (Carriers' Liability) Act 1959 plus the airline's conditions; many insurers require a claim to the airline first.</li>
+<li><strong>Mishandled bags, for context:</strong> SITA reported about 24 million bags mishandled in 2025, a rate of 4.9 per 1,000 passengers (<a href="https://rss.globenewswire.com/news-release/2026/06/30/3319453/0/en/tech-drove-down-mishandled-bag-rates-by-23-in-2025-but-mishandling-still-costs-the-industry-6-3-billion-a-year.html">SITA release, 30 June 2026</a>).</li>
+</ul>
+</section>
+
+<section class="cta">
+<h2>Want the full pack?</h2>
+<p>Baggage Claim Defence Kit: PDF guide, five editable Word letters (claim, follow-up, response to a refusal or underpayment, travel-insurance cover letter, card-dispute letter) and an Excel workbook (PIR and receipt logs, contents list, deadlines, cap check). One-off price, no percentage of anything you recover.</p>
+<a class="btn buy" id="buy" href="https://payhip.com/Andwatco?utm_source=baggage-claim-defence&amp;utm_medium=cta">Get the kit – A$19</a>
+<p class="small" style="color:#cfd6e4">Instant download, no support line. Not GST-registered, no GST charged.</p>
+</section>
+</main>
+<footer class="wrap"><p><strong>General information only, not legal advice.</strong> Nothing here promises any payment or outcome. Limits are caps on proven loss, not amounts you are owed. Rules and time limits differ by country, airline and ticket, and change. Andwat Co is not affiliated with any airline, IATA, ICAO, the IMF, SITA or any government agency, and does not take a percentage of any claim. No data leaves your browser.</p>
+<p>More free tools: <a href="https://bishoppjay-del.github.io/flight-delay-claim/?utm_source=baggage-claim-defence">Flight delay compensation calculator (EU261 / UK261)</a> · <a href="https://bishoppjay-del.github.io/rental-damage-defence/?utm_source=baggage-claim-defence">Rental car damage bill tool</a> · <a href="https://bishoppjay-del.github.io/bond-defence/?utm_source=baggage-claim-defence">Rental bond checker</a> · <a href="https://bishoppjay-del.github.io/energy-bill-decoder/?utm_source=baggage-claim-defence">Energy bill decoder</a></p>
+<p>© 2026 Andwat Co (ABN 77 173 994 186), Brisbane.</p></footer>
+<script src="js/letter.js"></script><script src="js/app.js"></script></body></html>
