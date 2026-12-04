@@ -18,3 +18,4 @@ footer{font-size:.9rem;color:#555;padding:24px 0 40px}footer a,main a{color:var(
 @media print{body{background:#fff}header,footer,.cta,button,.btn,nav{display:none!important}
 body.print-letter main>*{display:none!important}body.print-letter #printCopy{display:block!important}
 body.print-lists #checkOnly{display:block}body.print-lists main>section:not(#lists){display:none!important}}
+#faq h3{font-size:1.05rem;margin:18px 0 6px}#faq p{margin:0 0 8px}
